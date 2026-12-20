@@ -1,0 +1,206 @@
+[
+  {
+    "number": 1,
+    "scene": "road",
+    "fa": [
+      "اَلا یا اَیُّهَا السّاقی! اَدِرْ کَأسَاً و ناوِلْها!",
+      "که عشق، آسان نمود اوّل ولی افتاد مشکل‌ها"
+    ],
+    "en": [
+      "Cupbearer, send the cup around and pass it here.",
+      "Love seemed easy at first. Then came the difficulties."
+    ]
+  },
+  {
+    "number": 11,
+    "scene": "dawn",
+    "fa": [
+      "ساقی! به نورِ باده برافروز جامِ ما!",
+      "مطرب! بگو که کارِ جهان شُد به کامِ ما!"
+    ],
+    "en": [
+      "Cupbearer, light our cup with the glow of wine.",
+      "Musician, sing how the world has turned our way."
+    ]
+  },
+  {
+    "number": 115,
+    "scene": "garden",
+    "fa": [
+      "درختِ دوستی بنشان که کامِ دل به بار آرد",
+      "نهالِ دشمنی بَرکَن که رنج بی‌شمار آرد"
+    ],
+    "en": [
+      "Plant the tree of friendship. It bears the fruit your heart desires.",
+      "Uproot the sapling of enmity. It bears countless sorrows."
+    ]
+  },
+  {
+    "number": 143,
+    "scene": "road",
+    "fa": [
+      "سال‌ها دل طلبِ جامِ جم از ما می‌کرد",
+      "وآنچه خود داشت ز بیگانه تمنّا می‌کرد"
+    ],
+    "en": [
+      "For years my heart asked me for Jamshid’s cup,",
+      "begging a stranger for what it already possessed."
+    ]
+  },
+  {
+    "number": 152,
+    "scene": "dawn",
+    "fa": [
+      "در ازل پرتوِ حُسنت ز تجلی دَم زد",
+      "عشق پیدا شد و آتش به همه عالم زد"
+    ],
+    "en": [
+      "In eternity’s first light, a ray of your beauty shone forth.",
+      "Love appeared and set the whole world on fire."
+    ]
+  },
+  {
+    "number": 179,
+    "scene": "dawn",
+    "fa": [
+      "رسید مژده که ایّامِ غم نخواهد ماند",
+      "چنان نماند، چنین نیز هم نخواهد ماند"
+    ],
+    "en": [
+      "Good news has come. The days of sorrow will not last.",
+      "Those days passed away, and so will these."
+    ]
+  },
+  {
+    "number": 183,
+    "scene": "dawn",
+    "fa": [
+      "دوش وقتِ سَحَر، از غُصّه نجاتم دادند",
+      "واندر آن ظلمتِ شب، آبِ حیاتم دادند"
+    ],
+    "en": [
+      "At daybreak they delivered me from sorrow.",
+      "In the dark of night they gave me the water of life."
+    ]
+  },
+  {
+    "number": 22,
+    "scene": "road",
+    "fa": [
+      "چو بشنوی سخنِ اهلِ دل، مگو که خطاست",
+      "سخن‌شناس نه‌ای، جان من! خطا این جاست"
+    ],
+    "en": [
+      "When you hear those who speak from the heart, don’t call them mistaken.",
+      "My dear, the mistake lies in your hearing."
+    ]
+  },
+  {
+    "number": 232,
+    "scene": "dawn",
+    "fa": [
+      "بر سرِ آنم که گر ز دست برآید",
+      "دست به‌کاری زنم که غصّه سرآید"
+    ],
+    "en": [
+      "I have made up my mind, if it lies in my power,",
+      "to put my hand to a task that will end sorrow."
+    ]
+  },
+  {
+    "number": 255,
+    "scene": "garden",
+    "fa": [
+      "یوسفِ گم‌گشته بازآید به کنعان، غم مخور",
+      "کلبهٔ احزان شَوَد روزی گلستان، غم مخور"
+    ],
+    "en": [
+      "Lost Joseph will return to Canaan. Do not grieve.",
+      "One day this hut of sorrows will be a rose garden. Do not grieve."
+    ]
+  },
+  {
+    "number": 26,
+    "scene": "garden",
+    "fa": [
+      "زلف‌آشفته و خَوی‌کرده و خندان‌لب و مست",
+      "پیرهن‌چاک و غزل‌خوان و صُراحی در دست"
+    ],
+    "en": [
+      "Hair tousled, flushed, laughing and drunk,",
+      "shirt torn, singing a ghazal, a wine flask in hand…"
+    ]
+  },
+  {
+    "number": 3,
+    "scene": "garden",
+    "fa": [
+      "اگر آن تُرکِ شیرازی به‌‌ دست‌ آرَد دلِ ما را",
+      "به خال هِندویَش بَخشَم سَمَرقند و بُخارا را"
+    ],
+    "en": [
+      "If that Turk of Shiraz would take my heart,",
+      "for one dark beauty spot I’d give Samarkand and Bukhara."
+    ]
+  },
+  {
+    "number": 327,
+    "scene": "garden",
+    "fa": [
+      "مرا عهدی‌ست با جانان که تا جان در بدن دارم",
+      "هوادارانِ کویش را چو جانِ خویشتن دارم"
+    ],
+    "en": [
+      "I pledged to my beloved that while I have breath,",
+      "I’ll cherish those who love that lane as my own soul."
+    ]
+  },
+  {
+    "number": 36,
+    "scene": "garden",
+    "fa": [
+      "تا سرِ زلفِ تو در دستِ نسیم افتادست",
+      "دلِ سودازده از غُصه دو نیم افتادست"
+    ],
+    "en": [
+      "Ever since the breeze caught the tips of your curls,",
+      "my lovesick heart has been torn in two by grief."
+    ]
+  },
+  {
+    "number": 374,
+    "scene": "garden",
+    "fa": [
+      "بیا تا گل برافشانیم و می در ساغر اندازیم",
+      "فلک را سقف بشکافیم و طرحی نو دراندازیم"
+    ],
+    "en": [
+      "Come, let us scatter roses and pour wine into the cup.",
+      "Let us split the roof of heaven and draw a new design."
+    ]
+  },
+  {
+    "number": 47,
+    "scene": "road",
+    "fa": [
+      "به کویِ میکده هر سالِکی که رَه دانست",
+      "دری دگر زدن اندیشهٔ تَبَه دانست"
+    ],
+    "en": [
+      "Whoever learned the way to the tavern’s lane",
+      "knew it was folly to knock at any other door."
+    ]
+  },
+  {
+    "number": 5,
+    "scene": "dawn",
+    "fa": [
+      "دل می‌رود ز دستم، صاحب‌دلان! خدا را",
+      "دردا! که رازِ پنهان خواهد شد آشْکارا"
+    ],
+    "en": [
+      "My heart slips from my hands. For God’s sake, people of the heart!",
+      "Alas, the hidden secret will come to light."
+    ]
+  }
+]
