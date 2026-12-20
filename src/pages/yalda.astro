@@ -17,8 +17,8 @@ import poems from '../data/yalda.json'
       <h1>Yalda <i>with</i> Hafiz</h1>
       <div class="rule" lang="fa">فال حافظ</div>
       <form>
-        <p>Ask a question for a random reading, or enter a ghazal number from 1 to 495.</p>
-        <textarea dir="auto" enterkeyhint="go" maxlength="600" aria-label="Your question" placeholder="Your question or ghazal number…"></textarea>
+        <p>Use the question below, ask your own, or enter a ghazal number from 1 to 495.</p>
+        <textarea dir="auto" enterkeyhint="go" maxlength="600" aria-label="Your question" placeholder="What should I carry into the new year?"></textarea>
         <div class="controls">
           <button type="button" id="mic"><svg width="18" height="20" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="1" width="6" height="13" rx="3"/><path d="M3 10a7 7 0 0 0 14 0M10 17v4M6 21h8"/></svg><span>Speak</span></button>
           <select aria-label="Speech language"><option value="en-US">English</option><option value="fa-IR">فارسی</option></select>
@@ -105,7 +105,7 @@ import poems from '../data/yalda.json'
   }
   form.onsubmit = event => {
     event.preventDefault()
-    const question = input.value.trim()
+    const question = input.value.trim() || input.placeholder
     const listening = active
     finish()
     listening?.abort()
@@ -117,7 +117,7 @@ import poems from '../data/yalda.json'
     }
     poem = lookup ? poems[Number(lookup[1]) - 1] : poems[Math.floor(Math.random() * poems.length)]
     const row = /\b(love|romance|relationship|marry|marriage|partner|husband|wife|dating|heart|soulmate|ex)\b|عشق|ازدواج|معشوق|همسر/i.test(question) ? 0 :
-      /\b(move|travel|journey|leave|go|work|career|job|path|change|start|choose|future|road|home)\b|سفر|کار|راه|آینده|تغییر/i.test(question) ? 1 : 2
+      /\b(move|travel|journey|leave|go|work|career|job|path|change|start|choose|future|road|home|new year)\b|سفر|کار|راه|آینده|تغییر/i.test(question) ? 1 : 2
     const column = ['garden','road','dawn'].indexOf(poem.scene)
     painting.style.backgroundPosition = column * 50 + '% ' + row * 50 + '%'
     painting.setAttribute('aria-label', ['Two lovers','A rider','A scholar'][row] + ' ' +
@@ -174,7 +174,7 @@ import poems from '../data/yalda.json'
   .rule:before,.rule:after {content:'';height:1px;background:#ad8e5266;flex:1}
   p {white-space:pre-line;overflow-wrap:anywhere}
   textarea,button,select {font:inherit;color:inherit;border:1px solid #ae905b;border-radius:6px;background:#091f29;padding:12px}
-  textarea {width:100%;display:block;height:clamp(56px,12dvh,108px);padding:10px;resize:none;margin-bottom:10px;font-size:16px;line-height:1.35}
+  textarea {width:100%;display:block;height:clamp(68px,12dvh,108px);padding:10px;resize:none;margin-bottom:10px;font-size:16px;line-height:1.35}
   textarea::placeholder,small {color:#b6c8c7}
   button,select {cursor:pointer;font-size:16px;height:50px}
   button:hover,select:hover {border-color:#fff0d1;background:#194549}
@@ -224,7 +224,7 @@ import poems from '../data/yalda.json'
   .keyboard header,.keyboard .portrait,.keyboard h1,.keyboard .rule,.keyboard .label,.keyboard form p {display:none}
   .keyboard main {display:grid;grid-template-columns:1fr;place-items:center;padding:4px 0}
   .keyboard section {width:100%;max-width:500px}
-  .keyboard textarea {height:48px;margin-bottom:6px}
+  .keyboard textarea {height:48px;padding:2px 8px;margin-bottom:6px}
   .keyboard .controls {display:flex;gap:5px}
   .keyboard .controls>* {padding:3px;font-size:14px;height:40px}
   .keyboard svg {display:none}
