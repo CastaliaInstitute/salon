@@ -303,3 +303,17 @@ This work is licensed under [Creative Commons Attribution-NonCommercial-ShareAli
 A [Castalia Institute](https://castalia.institute) satellite
 
 </div>
+
+### Yalda with Hafiz
+
+[/yalda/](https://salon.castalia.institute/yalda/) draws uniformly from 495 ghazals.
+The question selects the figure in the miniature. The poem selects the setting.
+The opening card includes an English rendering. Arrow buttons page through
+the full Persian text one couplet at a time.
+
+The Persian text in `src/data/yalda.json` comes from the
+[Ganjoor database snapshot](https://github.com/ganjoor/ganjoor-db/tree/7ce93971bc028e1c4a9cddeb293a05a637c670da/data)
+for [Hafiz’s ghazals](https://ganjoor.net/hafez/ghazal/), category 24.
+Each record uses the number from its Ganjoor URL and stores the half-lines
+in verse order. The English openings are AI-assisted poetic renderings for
+the salon. The source link on each card opens the corresponding Ganjoor page.
